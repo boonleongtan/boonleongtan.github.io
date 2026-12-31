@@ -1,5 +1,5 @@
 import "./App.css";
-import { FaLinkedin } from "react-icons/fa";
+import { FaEnvelope, FaGithub, FaLinkedin, FaPhone } from "react-icons/fa";
 import nusLogo from "./assets/nus-logo.jpg";
 import Navbar from "./components/Navbar";
 
@@ -97,14 +97,16 @@ function App() {
 
                 <section id="contact" className="min-h-64 scroll-mt-24 pt-16">
                     <h3>Contact</h3>
-                    <a href="https://www.linkedin.com/in/tanboonleong" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="inline-block rounded-sm text-white hover:text-cyan-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">
-                        <FaLinkedin size={30} />
-                    </a>
-                    <p>Updating...</p>
-                    <div className="mt-4 space-y-1">
-                        <p><a href="mailto:tanboonleong@u.nus.edu" className="hover:underline">tanboonleong@u.nus.edu</a></p>
-                        <p><a href="https://www.linkedin.com/in/tanboonleong" className="hover:underline">linkedin.com/in/tanboonleong</a></p>
-                        <p><a href="https://github.com/boonleongtan" className="hover:underline">github.com/boonleongtan</a></p>
+                    <div className="flex items-center gap-5">
+                        {[
+                            { label: "Email tanboonleong@u.nus.edu", href: "mailto:tanboonleong@u.nus.edu", icon: FaEnvelope },
+                            { label: "LinkedIn", href: "https://www.linkedin.com/in/tanboonleong", icon: FaLinkedin },
+                            { label: "GitHub", href: "https://github.com/boonleongtan", icon: FaGithub },
+                        ].map(({ label, href, icon: Icon }) => (
+                            <a key={href} href={href} aria-label={label} title={label} className="rounded-sm text-white hover:text-cyan-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">
+                                <Icon size={Icon === FaPhone ? 24 : 30} />
+                            </a>
+                        ))}
                     </div>
                 </section>
             </main>
