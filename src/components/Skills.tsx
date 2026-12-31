@@ -2,12 +2,6 @@ import cLogo from "../assets/c-logo.png";
 import cppLogo from "../assets/cpp-logo.png";
 import pythonLogo from "../assets/python-logo.png";
 import sqlLogo from "../assets/sql-logo.png";
-import rr7Logo from "../assets/rr7-logo.png";
-import nextLogo from "../assets/next-logo.png";
-import expoLogo from "../assets/expo-logo.png";
-import flaskLogo from "../assets/flask-logo.png";
-import firebaseLogo from "../assets/firebase-logo.png";
-import supabaseLogo from "../assets/supabase-logo.png";
 
 export default function Skills() {
     return (
@@ -27,24 +21,7 @@ export default function Skills() {
                         ))}
                     </span>
                 </li>
-                <li>
-                    App and web:{" "}
-                    <span className="inline-flex flex-wrap items-center gap-x-3 gap-y-2 align-middle">
-                        {[
-                            { name: "React Router v7", logo: rr7Logo },
-                            { name: "Next", logo: nextLogo },
-                            { name: "Expo", logo: expoLogo },
-                            { name: "Flask", logo: flaskLogo },
-                            { name: "Firebase", logo: firebaseLogo },
-                            { name: "Supabase", logo: supabaseLogo },
-                        ].map(({ name, logo }, index) => (
-                            <span key={name} className="inline-flex items-center gap-1 whitespace-nowrap">
-                                <img src={logo} alt="" className="h-6 max-w-10 rounded-sm bg-white p-0.5 object-contain" />
-                                {name}{index < 5 && ","}
-                            </span>
-                        ))}
-                    </span>
-                </li>
+                <li>App and web: React Router v7, Next, Expo, Flask, Firebase, Supabase</li>
                 <li>Platforms and tools: GitHub, ROS 2, HuggingFace, UnityHub, Power BI</li>
                 <li>Hardware: ESP32, RPi, Arduino, ESP8266, Artix-7, MCXC444</li>
                 <li>Languages: Proficient in English and Mandarin (both spoken and written)</li>
