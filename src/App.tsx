@@ -2,11 +2,28 @@ import "./App.css";
 import { FaEnvelope, FaGithub, FaLinkedin, FaPhone } from "react-icons/fa";
 import nusLogo from "./assets/nus-logo.jpg";
 import Navbar from "./components/Navbar";
+import ProjectTile from "./components/ProjectTile";
 import Projects from "./components/Projects";
 import Skills from "./components/Skills";
 import Experiences from "./components/Experiences";
+import { projects } from "./projects";
 
 function App() {
+    if (window.location.pathname.startsWith("/projects/")) {
+        const slug = window.location.pathname.split("/")[2];
+        const project = projects.find((item) => item.slug === slug);
+
+        return (
+            <>
+                <Navbar />
+                <main className="mx-auto max-w-3xl px-6 pt-28 pb-24 leading-relaxed">
+                    <a href="/#projects" className="mb-6 inline-block rounded-sm border border-slate-700 px-3 py-2 text-cyan-300 hover:border-cyan-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">← Back to projects</a>
+                    {project ? <ProjectTile project={project} /> : <p>Project not found.</p>}
+                </main>
+            </>
+        );
+    }
+
     return (
         <>
             <Navbar />
