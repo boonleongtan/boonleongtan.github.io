@@ -62,8 +62,7 @@ function App() {
                 <Experiences />
 
                 <section id="contact" className="mt-16 scroll-mt-24 border-t border-slate-800 pt-8">
-                    <h3>Contact</h3>
-                    <div className="flex flex-wrap gap-x-8 gap-y-3">
+                    <div className="flex flex-wrap justify-center gap-x-8 gap-y-3">
                         {contacts.map(({ text, href, icon: Icon }) => (
                             <a key={href} href={href} className="flex min-w-0 items-center gap-3 rounded-sm text-white hover:text-cyan-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">
                                 <Icon aria-hidden="true" className="shrink-0" size={20} />
