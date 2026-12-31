@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 import huaweiLogo from "./assets/huawei-logo.png";
+import pillkakiImage from "./assets/pillkaki.png";
+import pillkakiProductImage from "./assets/pillkaki_pdt.png";
 import orbitalLogo from "./assets/orbital-logo.png";
 import tilaiLogo from "./assets/tilai-logo.png";
 import roboverseLogo from "./assets/roboverse-logo.png";
@@ -10,6 +12,8 @@ export type Project = {
     date: string;
     subtitle?: string;
     logo?: { src: string; alt: string };
+    image?: { src: string; alt: string };
+    hoverBackground?: string;
     content: ReactNode;
 };
 
@@ -20,6 +24,8 @@ export const projects: Project[] = [
         date: "Jul - Oct 2026",
         subtitle: "PillKaki (AI-powered Medication Adherence System) - App & Hardware Developer",
         logo: { src: huaweiLogo, alt: "Huawei logo" },
+        image: { src: pillkakiProductImage, alt: "PillKaki smart pillbox, app, and clinician dashboard" },
+        hoverBackground: pillkakiImage,
         content: (
             <ul className="mt-2 list-disc space-y-2 pl-5 text-slate-300">
                 <li>Developed an automated medication scanner and scheduler mobile app for caregivers and elderly, using OCR/NLP to convert medication labels into loggable routines.</li>
