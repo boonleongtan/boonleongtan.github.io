@@ -1,5 +1,5 @@
 import "./App.css";
-import { FaEnvelope, FaGithub, FaLinkedin, FaPhone } from "react-icons/fa";
+import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
 import nusLogo from "./assets/nus-logo.jpg";
 import Navbar from "./components/Navbar";
 import ProjectTile from "./components/ProjectTile";
@@ -7,6 +7,12 @@ import Projects from "./components/Projects";
 import Skills from "./components/Skills";
 import Experiences from "./components/Experiences";
 import { projects } from "./projects";
+
+const contacts = [
+    { label: "Email", text: "tanboonleong@u.nus.edu", href: "mailto:tanboonleong@u.nus.edu", icon: FaEnvelope },
+    { label: "LinkedIn", text: "LinkedIn", href: "https://www.linkedin.com/in/tanboonleong", icon: FaLinkedin },
+    { label: "GitHub", text: "GitHub", href: "https://github.com/boonleongtan", icon: FaGithub },
+];
 
 function App() {
     if (window.location.pathname.startsWith("/projects/")) {
@@ -41,6 +47,13 @@ function App() {
                 <p className="mt-6 max-w-2xl text-slate-300">
                     I'm a curious, self-directed learner passionate about bringing software and hardware together, especially in AIoT. I'm also interested in machine learning and training models for computer vision and reinforcement learning.
                 </p>
+                <div className="mt-4 flex gap-5" aria-label="Contact links">
+                    {contacts.map(({ label, href, icon: Icon }) => (
+                        <a key={href} href={href} aria-label={label} className="rounded-sm text-white hover:text-cyan-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">
+                            <Icon aria-hidden="true" size={24} />
+                        </a>
+                    ))}
+                </div>
 
                 <Projects />
 
@@ -50,15 +63,11 @@ function App() {
 
                 <section id="contact" className="mt-16 scroll-mt-24 border-t border-slate-800 pt-8">
                     <h3>Contact</h3>
-                    <div className="grid gap-3 sm:grid-cols-2">
-                        {[
-                            { label: "tanboonleong@u.nus.edu", href: "mailto:tanboonleong@u.nus.edu", icon: FaEnvelope },
-                            { label: "LinkedIn", href: "https://www.linkedin.com/in/tanboonleong", icon: FaLinkedin },
-                            { label: "GitHub", href: "https://github.com/boonleongtan", icon: FaGithub },
-                        ].map(({ label, href, icon: Icon }) => (
+                    <div className="flex flex-wrap gap-x-8 gap-y-3">
+                        {contacts.map(({ text, href, icon: Icon }) => (
                             <a key={href} href={href} className="flex min-w-0 items-center gap-3 rounded-sm text-white hover:text-cyan-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">
                                 <Icon aria-hidden="true" className="shrink-0" size={20} />
-                                <span className="break-all">{label}</span>
+                                <span className="break-all">{text}</span>
                             </a>
                         ))}
                     </div>
