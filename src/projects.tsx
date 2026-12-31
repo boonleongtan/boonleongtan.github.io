@@ -14,6 +14,7 @@ export type Project = {
     logo?: { src: string; alt: string };
     image?: { src: string; alt: string };
     hoverBackground?: string;
+    summary: string;
     content: ReactNode;
 };
 
@@ -26,6 +27,7 @@ export const projects: Project[] = [
         logo: { src: huaweiLogo, alt: "Huawei logo" },
         image: { src: pillkakiProductImage, alt: "PillKaki smart pillbox, app, and clinician dashboard" },
         hoverBackground: pillkakiImage,
+        summary: "An AI-powered medication system that turns medication labels into schedules and connects a smart pillbox to caregiver and clinician dashboards.",
         content: (
             <ul className="mt-2 list-disc space-y-2 pl-5 text-slate-300">
                 <li>Developed an automated medication scanner and scheduler mobile app for caregivers and elderly, using OCR/NLP to convert medication labels into loggable routines.</li>
@@ -38,6 +40,7 @@ export const projects: Project[] = [
         title: "Orbital (Apollo) | NUS SoC Software Development Project",
         date: "Jun - Aug 2026",
         logo: { src: orbitalLogo, alt: "Orbital Apollo II logo" },
+        summary: "A Wi-Fi appliance monitoring and control app with a Gemini chatbot that suggests ways to save electricity.",
         content: (
             <ul className="mt-2 list-disc space-y-2 pl-5 text-slate-300">
                 <li>Developed an Expo-Firebase app for monitoring and controlling electrical appliances via Wi-Fi, with a guardrailed Gemini chatbot to suggest electricity-saving actions.</li>
@@ -50,6 +53,7 @@ export const projects: Project[] = [
         date: "Jun 2025 & 2026",
         subtitle: "TIL-AI Finalist",
         logo: { src: tilaiLogo, alt: "TIL-AI logo" },
+        summary: "An AI challenge spanning computer vision, speech recognition, OCR, retrieval-augmented answers, and autonomous exploration.",
         content: (
             <ul className="mt-2 list-disc pl-5 text-slate-300">
                 <li>Tuned and trained models for CV (YOLO), ASR (Whisper), OCR (TrOCR), NLP-RAG (Qwen) to complete challenges. Built agents for Autonomous Exploration via BFS planning, behaviour cloning, PPO, and rule-based heuristics to achieve top 10 AE score in qualifiers.</li>
@@ -62,6 +66,7 @@ export const projects: Project[] = [
         date: "Jun 2025 & 2026",
         subtitle: "Roboverse 2nd Runner Up",
         logo: { src: roboverseLogo, alt: "Roboverse logo" },
+        summary: "A drone simulation challenge involving maze navigation, barrel detection, arena mapping, and moving-target tracking.",
         content: (
             <ul className="mt-2 list-disc pl-5 text-slate-300">
                 <li>Semi-finals: Programmed a PX4 drone to autonomously navigate a known maze and identify barrels using YOLO in Gazebo sim. Finals: Programmed mapping drones to lawnmow the arena; HULA drones to track down moving ground targets in the same space.</li>

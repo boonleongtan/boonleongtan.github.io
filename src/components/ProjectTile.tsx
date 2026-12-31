@@ -15,7 +15,7 @@ export default function ProjectTile({ project, href }: { project: Project; href?
                         {project.subtitle && <p className="mt-1 text-slate-200">{project.subtitle}</p>}
                     </div>
                 </div>
-                {project.content}
+                {href ? <p className="mt-2 text-slate-300">{project.summary}</p> : project.content}
             </div>
             {project.image && <img src={project.image.src} alt={project.image.alt} className="w-3/4 max-w-72 self-center rounded-sm bg-white object-contain md:w-1/3 md:max-w-xl md:self-auto" />}
         </div>
