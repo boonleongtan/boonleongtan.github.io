@@ -21,6 +21,10 @@ function App() {
                     </div>
                 </section>
 
+                <p className="mt-6 max-w-2xl text-slate-300">
+                    I'm a curious, self-directed learner passionate about bringing software and hardware together, especially in AIoT. I'm also interested in machine learning and training models for computer vision and reinforcement learning.
+                </p>
+
                 <Projects />
 
                 <Skills />
