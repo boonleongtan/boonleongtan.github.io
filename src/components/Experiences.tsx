@@ -1,5 +1,6 @@
 import ExperienceTile from "./ExperienceTile";
 import tinkertankerLogo from "../assets/tinkertanker-logo.png";
+import tinkertankerPears from "../assets/tinkertanker-pears.png";
 
 export default function Experiences() {
     return (
@@ -11,6 +12,7 @@ export default function Experiences() {
                 role="Software and Curriculum Development Intern (Blog)"
                 href="https://tinkercademy.com/blog/2025/games-claude-and-a-new-teacher-platform/?sharedUserId=boonleongleon"
                 image={tinkertankerLogo}
+                hoverBackground={tinkertankerPears}
             >
                 <ul className="mt-2 list-disc space-y-2 pl-5 text-slate-300">
                     <li>Redesigned the frontend (React Router v7) of a teacher management system used to schedule teaching staff and track payroll, with a focus on usability.</li>
