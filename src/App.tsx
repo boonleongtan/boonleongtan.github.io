@@ -16,7 +16,7 @@ function App() {
         return (
             <>
                 <Navbar />
-                <main className="mx-auto max-w-3xl px-6 pt-28 pb-24 leading-relaxed">
+                <main className="mx-auto w-full px-6 pt-28 pb-24 leading-relaxed sm:px-8 lg:px-12">
                     <a href="/#projects" className="mb-6 inline-block rounded-sm border border-slate-700 px-3 py-2 text-cyan-300 hover:border-cyan-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">← Back to projects</a>
                     {project ? <ProjectTile project={project} /> : <p>Project not found.</p>}
                 </main>
@@ -28,7 +28,7 @@ function App() {
         <>
             <Navbar />
 
-            <main className="mx-auto max-w-3xl px-6 pt-28 pb-24 leading-relaxed">
+            <main className="mx-auto w-full px-6 pt-28 pb-24 leading-relaxed sm:px-8 lg:px-12">
                 <section className="flex items-center gap-4">
                     <img src={nusLogo} alt="NUS logo" className="h-16 w-16 object-contain sm:h-20 sm:w-20" />
                     <div>
