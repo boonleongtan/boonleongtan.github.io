@@ -36,7 +36,7 @@ function App() {
 
             <main className="mx-auto w-full px-6 pt-28 pb-24 leading-relaxed sm:px-8 lg:px-12">
                 <section className="flex items-center gap-4">
-                    <img src={nusLogo} alt="NUS logo" className="h-16 w-16 object-contain sm:h-20 sm:w-20" />
+                    <img src={nusLogo} alt="NUS logo" className="h-16 w-auto shrink-0 rounded-lg sm:h-20" />
                     <div>
                         <h1>Tan Boon Leong</h1>
                         <p>Computer Engineering • Year 2</p>
