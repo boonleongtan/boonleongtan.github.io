@@ -11,6 +11,13 @@ import tilaiEvent from "./assets/tilai-event.png";
 import roboverseLogo from "./assets/roboverse-logo.png";
 import roboverseArena from "./assets/roboverse-actual.jpg";
 import roboverseSim from "./assets/roboverse-sim.jpg";
+import roboverseBarrel from "./assets/roboverse-barrel.jpg";
+import roboverseBarrel2 from "./assets/roboverse-barrel2.jpg";
+import roboverseBarrel3 from "./assets/roboverse-barrel3.jpg";
+import roboverseRos2 from "./assets/roboverse-ros2.png";
+import roboverseMapping from "./assets/roboverse-mapping.png";
+import roboverseLanding from "./assets/roboverse-landing.png";
+import roboverseConvoy from "./assets/roboverse-convoy.png";
 
 export type Project = {
     slug: string;
@@ -22,6 +29,7 @@ export type Project = {
     hoverBackground?: string;
     summary: string;
     content: ReactNode;
+    gallery?: { src: string; alt: string }[];
 };
 
 export const projects: Project[] = [
@@ -78,6 +86,17 @@ export const projects: Project[] = [
         logo: { src: roboverseLogo, alt: "Roboverse logo" },
         image: { src: roboverseArena, alt: "Roboverse drone arena with obstacles and landing markers" },
         hoverBackground: roboverseSim,
+        gallery: [
+            { src: roboverseSim, alt: "Gazebo simulation of the RoboVerse maze" },
+            { src: roboverseArena, alt: "RoboVerse drone arena with obstacles and landing markers" },
+            { src: roboverseMapping, alt: "Mapping drone and arena map workflow" },
+            { src: roboverseLanding, alt: "HULA drone landing zones shown on the arena map" },
+            { src: roboverseConvoy, alt: "Ground robot convoy and tracking drone workflow" },
+            { src: roboverseBarrel, alt: "Red barrel detected in the simulated maze" },
+            { src: roboverseBarrel2, alt: "Red barrels detected in the simulated maze" },
+            { src: roboverseBarrel3, alt: "Yellow barrel detected in the simulated maze" },
+            { src: roboverseRos2, alt: "ROS 2 turtlesim and terminal demonstration" },
+        ],
         summary: "A drone simulation challenge involving maze navigation, barrel detection, arena mapping, and moving-target tracking.",
         content: (
             <ul className="mt-2 list-disc pl-5 text-slate-300">
