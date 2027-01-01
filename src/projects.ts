@@ -15,7 +15,8 @@ export type Project = {
     image?: { src: string; alt: string };
     hoverBackground?: string;
     summary: string;
-    content: ReactNode;
+    role: ReactNode;
+    challengesAndSolutions: string;
     gallery?: { src: string; alt: string }[];
     download?: { href: string; label: string };
 };

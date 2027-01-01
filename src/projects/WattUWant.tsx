@@ -18,7 +18,8 @@ const wattuwant: Project = {
     gallery: [{ src: wattuwantPoster, alt: "WattUWant project poster" }],
     download: { href: wattuwantReadme, label: "Download project README (PDF)" },
     summary: "A Wi-Fi appliance monitoring and control app with a Gemini chatbot that suggests ways to save electricity.",
-    content: (
+    challengesAndSolutions: "Updating...",
+    role: (
         <ul className="mt-2 list-disc space-y-2 pl-5 text-slate-300">
             <li>Developed an Expo-Firebase app for monitoring and controlling electrical appliances via Wi-Fi, with a guardrailed Gemini chatbot to suggest electricity-saving actions.</li>
         </ul>

@@ -32,7 +32,8 @@ const roboverse: Project = {
         { src: roboverseRos2, alt: "ROS 2 turtlesim and terminal demonstration" },
     ],
     summary: "A drone simulation challenge involving maze navigation, barrel detection, arena mapping, and moving-target tracking.",
-    content: (
+    challengesAndSolutions: "Updating...",
+    role: (
         <ul className="mt-2 list-disc pl-5 text-slate-300">
             <li>Semi-finals: Programmed a PX4 drone to autonomously navigate a known maze and identify barrels using YOLO in Gazebo sim. Finals: Programmed mapping drones to lawnmow the arena; HULA drones to track down moving ground targets in the same space.</li>
         </ul>

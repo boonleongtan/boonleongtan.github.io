@@ -14,10 +14,11 @@ export default function ProjectPage({ project }: { project: Project }) {
             </header>
             <section className="mt-12 max-w-5xl">
                 <h2>Role</h2>
-                {project.content}
+                {project.role}
             </section>
             <section className="mt-12">
                 <h2>Challenges and Solutions</h2>
+                <p className="mt-2 text-slate-300">{project.challengesAndSolutions}</p>
                 {project.gallery && (
                     <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
                         {project.gallery.map(({ src, alt }) => (

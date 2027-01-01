@@ -14,7 +14,8 @@ const pillkaki: Project = {
     image: { src: pillkakiProductImage, alt: "PillKaki smart pillbox, app, and clinician dashboard" },
     hoverBackground: pillkakiImage,
     summary: "An AI-powered medication system that turns medication labels into schedules and connects a smart pillbox to caregiver and clinician dashboards.",
-    content: (
+    challengesAndSolutions: "Updating...",
+    role: (
         <ul className="mt-2 list-disc space-y-2 pl-5 text-slate-300">
             <li>Developed an automated medication scanner and scheduler mobile app for caregivers and elderly, using OCR/NLP to convert medication labels into loggable routines.</li>
             <li>Designed, 3D-printed and wired an ESP32 electronic modular pillbox that syncs app reminders and tracks dosage compliance to dashboards for healthcare professionals.</li>
