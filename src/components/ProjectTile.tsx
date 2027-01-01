@@ -1,6 +1,8 @@
 import type { Project } from "../projects";
+import useScrollReveal from "./useScrollReveal";
 
 export default function ProjectTile({ project, href }: { project: Project; href?: string }) {
+    const { ref, visible } = useScrollReveal();
     const className = "group relative block overflow-hidden border-l-2 border-slate-700 py-4 pr-3 pl-5";
     const content = (
         <div className="flex flex-col gap-5 md:flex-row md:items-center">
@@ -22,11 +24,11 @@ export default function ProjectTile({ project, href }: { project: Project; href?
     );
 
     return href ? (
-        <a href={href} className={`${className} hover:border-cyan-300 hover:bg-slate-900/50 focus-visible:border-cyan-300 focus-visible:bg-slate-900/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300`}>
+        <a ref={ref} href={href} className={`${className} hover:border-cyan-300 hover:bg-slate-900/50 focus-visible:border-cyan-300 focus-visible:bg-slate-900/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300`}>
             {project.hoverBackground && (
                 <span
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-0 motion-safe:transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100"
+                    className={`pointer-events-none absolute inset-0 bg-cover bg-center motion-safe:transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 ${visible ? "opacity-100" : "opacity-0"}`}
                     style={{ backgroundImage: `linear-gradient(90deg, rgb(2 6 23 / 92%), rgb(2 6 23 / 72%)), url(${project.hoverBackground})` }}
                 />
             )}
