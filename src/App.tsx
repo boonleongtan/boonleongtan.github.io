@@ -3,9 +3,10 @@ import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
 import nusLogo from "./assets/nus-logo.jpg";
 import Navbar from "./components/Navbar";
 import ProjectPage from "./components/ProjectPage";
-import Projects from "./components/Projects";
+import ProjectTile from "./components/ProjectTile";
 import Skills from "./components/Skills";
-import Experiences from "./components/Experiences";
+import ExperienceTile from "./components/ExperienceTile";
+import tinkertanker from "./experiences/Tinkertanker";
 import { projects } from "./projects";
 
 const contacts = [
@@ -55,11 +56,21 @@ function App() {
                     ))}
                 </div>
 
-                <Projects />
+                <section id="projects" className="mt-10 scroll-mt-24 border-t border-slate-800 pt-8">
+                    <h3>Projects and Competitions</h3>
+                    <div className="space-y-3">
+                        {projects.map((project) => (
+                            <ProjectTile key={project.slug} project={project} href={`/projects/${project.slug}`} />
+                        ))}
+                    </div>
+                </section>
 
                 <Skills />
 
-                <Experiences />
+                <section id="experiences" className="mt-16 scroll-mt-24 border-t border-slate-800 pt-8">
+                    <h3>Internship Experience</h3>
+                    <ExperienceTile {...tinkertanker} />
+                </section>
 
                 <section id="contact" className="mt-16 scroll-mt-24 border-t border-slate-800 pt-8">
                     <div className="flex flex-wrap justify-center gap-x-8 gap-y-3">
