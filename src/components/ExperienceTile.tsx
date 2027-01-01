@@ -8,10 +8,10 @@ type ExperienceTileProps = {
     href: string;
     image?: string;
     hoverBackground?: string;
-    children: ReactNode;
+    content: ReactNode;
 };
 
-export default function ExperienceTile({ title, date, role, href, image, hoverBackground, children }: ExperienceTileProps) {
+export default function ExperienceTile({ title, date, role, href, image, hoverBackground, content }: ExperienceTileProps) {
     const { ref, visible } = useScrollReveal();
     return (
         <a
@@ -36,7 +36,7 @@ export default function ExperienceTile({ title, date, role, href, image, hoverBa
                     <p className="mt-1 text-slate-200">{role}</p>
                 </div>
             </div>
-            <div className="relative">{children}</div>
+            <div className="relative">{content}</div>
             <span className={`absolute inset-x-0 bottom-0 z-10 flex h-12 items-center justify-end bg-cyan-300 px-5 font-semibold text-slate-950 motion-safe:transition-transform motion-safe:duration-200 group-hover:translate-y-0 group-focus-visible:translate-y-0 ${visible ? "translate-y-0" : "translate-y-full"}`}>
                 Visit blog →
             </span>
