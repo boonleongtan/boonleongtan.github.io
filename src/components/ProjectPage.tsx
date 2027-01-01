@@ -1,6 +1,10 @@
+import { useRef, useState } from "react";
 import type { Project } from "../projects";
 
 export default function ProjectPage({ project }: { project: Project }) {
+    const dialogRef = useRef<HTMLDialogElement>(null);
+    const [selectedImage, setSelectedImage] = useState<{ src: string; alt: string } | null>(null);
+
     return (
         <article className="max-w-5xl">
             <header>
@@ -17,13 +21,25 @@ export default function ProjectPage({ project }: { project: Project }) {
                 {project.gallery && (
                     <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
                         {project.gallery.map(({ src, alt }) => (
-                            <div key={src} className="flex aspect-[4/3] items-center justify-center bg-slate-900">
+                            <button key={src} type="button" aria-label={`Enlarge ${alt}`} onClick={() => {
+                                setSelectedImage({ src, alt });
+                                dialogRef.current?.showModal();
+                            }} className="flex aspect-[4/3] items-center justify-center bg-slate-900 cursor-zoom-in focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">
                                 <img src={src} alt={alt} loading="lazy" className="h-full w-full object-contain" />
-                            </div>
+                            </button>
                         ))}
                     </div>
                 )}
+                {project.download && <a href={project.download.href} download className="mt-6 inline-block text-cyan-300 underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">{project.download.label}</a>}
             </section>
+            <dialog ref={dialogRef} onClick={(event) => {
+                if (event.target === event.currentTarget) dialogRef.current?.close();
+            }} className="m-auto max-h-[95vh] w-[95vw] max-w-[95vw] overflow-y-auto bg-slate-950 p-0 backdrop:bg-black/85">
+                <div className="sticky top-0 z-10 flex justify-end p-2">
+                    <button type="button" onClick={() => dialogRef.current?.close()} aria-label="Close image" className="bg-slate-950 px-3 py-1 text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300">Close</button>
+                </div>
+                {selectedImage && <img src={selectedImage.src} alt={selectedImage.alt} className="block h-auto w-full" />}
+            </dialog>
         </article>
     );
 }
