@@ -5,9 +5,11 @@ import tilaiEvent from "../assets/tilai/tilai-event.png";
 
 const tilai: Project = {
     slug: "tilai",
-    title: "DSTA BrainHack",
+    tileTitle: "DSTA BrainHack",
     date: "Jun 2025 & 2026",
-    subtitle: "TIL-AI Finalist",
+    tileSubtitle: "TIL-AI Finalist",
+    pageTitle: "TIL-AI Finalist",
+    pageSubtitle: "DSTA BrainHack",
     logo: { src: tilaiLogo, alt: "TIL-AI logo" },
     image: { src: tilaiEvent, alt: "TIL-AI competition stage and game arena" },
     hoverBackground: tilaiBomberman,

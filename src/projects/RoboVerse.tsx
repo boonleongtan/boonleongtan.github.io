@@ -12,9 +12,11 @@ import roboverseConvoy from "../assets/roboverse/roboverse-convoy.png";
 
 const roboverse: Project = {
     slug: "roboverse",
-    title: "DSTA BrainHack",
+    tileTitle: "DSTA BrainHack",
     date: "Jun 2025 & 2026",
-    subtitle: "Roboverse 2nd Runner Up",
+    tileSubtitle: "Roboverse 2nd Runner Up",
+    pageTitle: "Roboverse 2nd Runner Up",
+    pageSubtitle: "DSTA BrainHack",
     logo: { src: roboverseLogo, alt: "Roboverse logo" },
     image: { src: roboverseArena, alt: "Roboverse drone arena with obstacles and landing markers" },
     hoverBackground: roboverseSim,

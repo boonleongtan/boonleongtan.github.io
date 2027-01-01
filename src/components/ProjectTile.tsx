@@ -11,10 +11,10 @@ export default function ProjectTile({ project, href }: { project: Project; href?
                     {project.logo && <img src={project.logo.src} alt={project.logo.alt} className="size-10 shrink-0 rounded-sm bg-white p-0.5 object-contain" />}
                     <div className="min-w-0 flex-1">
                         <div className="flex flex-wrap justify-between gap-x-4">
-                            <h4 className="font-semibold">{project.title}</h4>
+                            <h4 className="font-semibold">{project.tileTitle}</h4>
                             <p className="text-slate-400">{project.date}</p>
                         </div>
-                        {project.subtitle && <p className="mt-1 text-slate-200">{project.subtitle}</p>}
+                        {project.tileSubtitle && <p className="mt-1 text-slate-200">{project.tileSubtitle}</p>}
                     </div>
                 </div>
                 {href ? <p className="mt-2 text-slate-300">{project.summary}</p> : project.content}

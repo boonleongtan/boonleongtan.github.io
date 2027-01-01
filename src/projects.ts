@@ -6,9 +6,11 @@ import roboverse from "./projects/RoboVerse";
 
 export type Project = {
     slug: string;
-    title: string;
+    tileTitle: string;
     date: string;
-    subtitle?: string;
+    tileSubtitle: string;
+    pageTitle: string;
+    pageSubtitle: string;
     logo?: { src: string; alt: string };
     image?: { src: string; alt: string };
     hoverBackground?: string;

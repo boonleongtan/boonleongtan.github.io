@@ -7,8 +7,11 @@ import wattuwantReadme from "../assets/wattuwant/wuw_readme.pdf";
 
 const wattuwant: Project = {
     slug: "wattuwant",
-    title: "Orbital (Apollo) | NUS SoC Software Development Project",
+    tileTitle: "Orbital (Apollo) | NUS SoC Software Development Project",
     date: "Jun - Aug 2026",
+    tileSubtitle: "WattUWant",
+    pageTitle: "WattUWant",
+    pageSubtitle: "Orbital (Apollo) | NUS SoC Software Development Project",
     logo: { src: orbitalLogo, alt: "Orbital Apollo II logo" },
     image: { src: wattuwantHome, alt: "WattUWant app home screen showing live appliances" },
     hoverBackground: wattuwantLogo,

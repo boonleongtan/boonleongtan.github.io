@@ -5,9 +5,11 @@ import pillkakiProductImage from "../assets/pillkaki/pillkaki_pdt.png";
 
 const pillkaki: Project = {
     slug: "pillkaki",
-    title: "Huawei Tech4City | 2nd Runner Up",
+    tileTitle: "Huawei Tech4City | 2nd Runner Up",
     date: "Jul - Oct 2026",
-    subtitle: "PillKaki (AI-powered Medication Adherence System) - App & Hardware Developer",
+    tileSubtitle: "PillKaki (AI-powered Medication Adherence System) - App & Hardware Developer",
+    pageTitle: "PillKaki (AI-powered Medication Adherence System) - App & Hardware Developer",
+    pageSubtitle: "Huawei Tech4City | 2nd Runner Up",
     logo: { src: huaweiLogo, alt: "Huawei logo" },
     image: { src: pillkakiProductImage, alt: "PillKaki smart pillbox, app, and clinician dashboard" },
     hoverBackground: pillkakiImage,
