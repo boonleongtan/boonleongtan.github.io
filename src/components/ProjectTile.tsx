@@ -17,7 +17,7 @@ export default function ProjectTile({ project, href }: { project: Project; href?
                 </div>
                 {href ? <p className="mt-2 text-slate-300">{project.summary}</p> : project.content}
             </div>
-            {project.image && <img src={project.image.src} alt={project.image.alt} className="w-3/4 max-w-72 self-center rounded-sm bg-white object-contain md:w-1/3 md:max-w-xl md:self-auto" />}
+            {project.image && <img src={project.image.src} alt={project.image.alt} className={`self-center rounded-sm bg-white object-contain md:self-auto ${project.slug === "wattuwant" ? "w-[25%] max-w-24 md:w-[11.111%] md:max-w-48" : "w-3/4 max-w-72 md:w-1/3 md:max-w-xl"}`} />}
         </div>
     );
 

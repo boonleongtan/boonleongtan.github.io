@@ -3,8 +3,12 @@ import huaweiLogo from "./assets/huawei-logo.png";
 import pillkakiImage from "./assets/pillkaki.png";
 import pillkakiProductImage from "./assets/pillkaki_pdt.png";
 import orbitalLogo from "./assets/orbital-logo.png";
+import wattuwantLogo from "./assets/wuwlogoclear.png";
+import wattuwantHome from "./assets/wuwhome.jpg";
 import tilaiLogo from "./assets/tilai-logo.png";
 import roboverseLogo from "./assets/roboverse-logo.png";
+import roboverseArena from "./assets/roboverse-actual.jpg";
+import roboverseSim from "./assets/roboverse-sim.jpg";
 
 export type Project = {
     slug: string;
@@ -40,6 +44,8 @@ export const projects: Project[] = [
         title: "Orbital (Apollo) | NUS SoC Software Development Project",
         date: "Jun - Aug 2026",
         logo: { src: orbitalLogo, alt: "Orbital Apollo II logo" },
+        image: { src: wattuwantHome, alt: "WattUWant app home screen showing live appliances" },
+        hoverBackground: wattuwantLogo,
         summary: "A Wi-Fi appliance monitoring and control app with a Gemini chatbot that suggests ways to save electricity.",
         content: (
             <ul className="mt-2 list-disc space-y-2 pl-5 text-slate-300">
@@ -66,6 +72,8 @@ export const projects: Project[] = [
         date: "Jun 2025 & 2026",
         subtitle: "Roboverse 2nd Runner Up",
         logo: { src: roboverseLogo, alt: "Roboverse logo" },
+        image: { src: roboverseArena, alt: "Roboverse drone arena with obstacles and landing markers" },
+        hoverBackground: roboverseSim,
         summary: "A drone simulation challenge involving maze navigation, barrel detection, arena mapping, and moving-target tracking.",
         content: (
             <ul className="mt-2 list-disc pl-5 text-slate-300">
