@@ -1,6 +1,6 @@
 import ExperienceTile from "./ExperienceTile";
-import tinkertankerLogo from "../assets/tinkertanker-logo.png";
-import tinkertankerPears from "../assets/tinkertanker-pears.png";
+import tinkertankerLogo from "../assets/experiences/tinkertanker-logo.png";
+import tinkertankerPears from "../assets/experiences/tinkertanker-pears.png";
 
 export default function Experiences() {
     return (

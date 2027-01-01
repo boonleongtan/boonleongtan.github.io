@@ -1,7 +1,7 @@
-import cLogo from "../assets/c-logo.png";
-import cppLogo from "../assets/cpp-logo.png";
-import pythonLogo from "../assets/python-logo.png";
-import sqlLogo from "../assets/sql-logo.png";
+import cLogo from "../assets/skills/c-logo.png";
+import cppLogo from "../assets/skills/cpp-logo.png";
+import pythonLogo from "../assets/skills/python-logo.png";
+import sqlLogo from "../assets/skills/sql-logo.png";
 
 export default function Skills() {
     return (
