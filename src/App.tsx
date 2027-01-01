@@ -34,7 +34,7 @@ function App() {
         <>
             <Navbar />
 
-            <main className="mx-auto w-full px-6 pt-28 pb-24 leading-relaxed sm:px-8 lg:px-12">
+            <main id="top" className="mx-auto w-full px-6 pt-28 pb-12 leading-relaxed sm:px-8 lg:px-12">
                 <section className="flex items-center gap-4">
                     <img src={nusLogo} alt="NUS logo" className="h-16 w-auto shrink-0 rounded-lg sm:h-20" />
                     <div>
@@ -72,6 +72,10 @@ function App() {
                     </div>
                 </section>
             </main>
+            <footer className="flex items-center justify-between gap-4 px-6 pb-6 text-sm text-slate-400 sm:px-8 lg:px-12">
+                <span>© Tan Boon Leong</span>
+                <a href="#top" className="rounded-sm text-right hover:text-cyan-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">Back to top ↑</a>
+            </footer>
         </>
     );
 }

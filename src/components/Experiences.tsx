@@ -8,8 +8,8 @@ export default function Experiences() {
             <h3>Internship Experience</h3>
             <ExperienceTile
                 title="Tinkertanker"
-                date="Apr 2025 - Jul 2025"
-                role="Software and Curriculum Development Intern (Blog)"
+                date="Apr - Jul 2025"
+                role="Software and Curriculum Development Intern"
                 href="https://tinkercademy.com/blog/2025/games-claude-and-a-new-teacher-platform/?sharedUserId=boonleongleon"
                 image={tinkertankerLogo}
                 hoverBackground={tinkertankerPears}
