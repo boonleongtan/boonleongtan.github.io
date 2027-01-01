@@ -6,6 +6,8 @@ import orbitalLogo from "./assets/orbital-logo.png";
 import wattuwantLogo from "./assets/wuwlogoclear.png";
 import wattuwantHome from "./assets/wuwhome.jpg";
 import tilaiLogo from "./assets/tilai-logo.png";
+import tilaiBomberman from "./assets/tilai-bomberman.png";
+import tilaiEvent from "./assets/tilai-event.png";
 import roboverseLogo from "./assets/roboverse-logo.png";
 import roboverseArena from "./assets/roboverse-actual.jpg";
 import roboverseSim from "./assets/roboverse-sim.jpg";
@@ -59,6 +61,8 @@ export const projects: Project[] = [
         date: "Jun 2025 & 2026",
         subtitle: "TIL-AI Finalist",
         logo: { src: tilaiLogo, alt: "TIL-AI logo" },
+        image: { src: tilaiEvent, alt: "TIL-AI competition stage and game arena" },
+        hoverBackground: tilaiBomberman,
         summary: "An AI challenge spanning computer vision, speech recognition, OCR, retrieval-augmented answers, and autonomous exploration.",
         content: (
             <ul className="mt-2 list-disc pl-5 text-slate-300">
